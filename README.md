@@ -59,7 +59,7 @@
   <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="16625824" height="30" width="40" /></a>
 </p>
 
-![Spotify- Last played](https://spotify-recently-played-readme.vercel.app/api?count=2&user=qn51eemsp5t92uiquw5yjuugk&width=1000)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=qn51eemsp5t92uiquw5yjuugk)
 
 <hr>
 
